@@ -1,0 +1,6 @@
+sources:
+  - name: dataset
+    database: abiding-ripple-477117-a9
+    schema: dataset
+    tables:
+      - name: raw_sales
